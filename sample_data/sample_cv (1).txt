@@ -1,0 +1,6 @@
+Alex Example
+BSc Computer Science
+Junior Data / Python Developer
+Two years of experience in data analysis and software projects.
+Skills: Python, SQL, Pandas, Streamlit, Git, Excel and data analysis.
+Completed projects involving data cleaning, dashboards and database queries.
